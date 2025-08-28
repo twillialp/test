@@ -1,0 +1,9 @@
+To initialize a new repo in our terminal:
+git init
+git commit -m "starting a new project"
+From our browser:
+make a new repo with the same name as folder
+copy the three lines of code 
+paste three lines of code in our terminal
+
+Finally - cross fingers and hope for the best

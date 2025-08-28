@@ -1,0 +1,46 @@
+section{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    border-style: solid;
+    border-radius: 20px;
+    border-color: teal;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+ul{
+    display: inline;
+    text-align: center;
+    align-items: center;
+    margin-right: 30px;
+    
+}
+.facts{
+    display: flex;
+    margin-bottom: 20px;
+}
+img{
+    max-width: 250px;
+    max-height: 250px;
+    margin-top: 20px;
+}
+.label{
+    font-weight: bold;
+}
+table
+{
+border: 1px solid black;
+  border-collapse: collapse;
+}
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
